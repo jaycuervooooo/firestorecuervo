@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "582960936076",
+    "project_id": "ovalgonapp",
+    "storage_bucket": "ovalgonapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582960936076:android:0695e27faed45fe45377a9",
+        "android_client_info": {
+          "package_name": "com.example.yawa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrUszK5Dz04kSrEFVi-LZ_zuvQUWr-iVM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="etFirst" type="id">etFirst</item>
+    <item name="etLast" type="id">etLast</item>
+    <item name="etDesc" type="id">etDesc</item>
+    <item name="etSearch" type="id">etSearch</item>
+    <item name="btnCreate" type="id">btnCreate</item>
+    <item name="btnSearch" type="id">btnSearch</item>
+    <item name="btnUpdate" type="id">btnUpdate</item>
+    <item name="btnDelete" type="id">btnDelete</item>
+    <item name="tvUsers" type="id">tvUsers</item>
+</resources>
